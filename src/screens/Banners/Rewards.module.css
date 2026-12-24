@@ -271,6 +271,7 @@
   width: min(48%, 190px);
 }
 .stationery article {
+  text-align: left;
   width: 82%;
   margin-top: 20px;
   padding-top: 20px;

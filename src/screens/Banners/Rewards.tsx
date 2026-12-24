@@ -77,6 +77,24 @@ const dedications: Readonly<Record<string, string>> = {
   towa: "De Caelum para Jun",
 };
 
+const birthdayMessages = {
+  towa: `Oie, Junzito! Eu não sou muito bom com textos assim, mas, bem, quero te desejar um feliz aniversário. Não nos falamos como eu gostaria, mas saiba que você é um amigo muito especial para mim, você é uma ótima pessoa, um bom amigo, animado e criativo. espero que esse seja o primeiro de muitos aniversários que vamos passar juntos. Tudo de bom para ti!`,
+  hiroshi: `oi juniper. bem como vc sabe no início quando eu entrei no server da Diana a gente não aguentava respirar perto um do outro chega até ser engraçado de hoje nos damos minimamente bem hoje em dia, queria escrever uma mensagem grande e tudo mais mas honestamente não tenho criatividade pra pensar em textos bonitinhos e longos então eu fiz apenas o básico, mas espero que vc goste de toda forma e que aproveite seus dias muito bem
+então só queria desejar um feliz aniversário e um feliz natal pra vc. vc merece carinha`,
+  sammy: `Olá junjun, é hoje, achou que  íamos deixar passar em branco? Nem pensar, estamos aqui hoje todos reunidos para lhe entregar essa surpresa simples mas de coração para um amigo muito especial, você é uma pessoa linda de espírito e coração que leva alegria por onde você passa, e só quem te conhece melhor a cada dia pode desfrutar desse privilégio, fico feliz em ter te conhecido e ter virado seu amigo, agora eu sei que todos os meus dias vai ter um pouco da magia Juniper, e quero que continue assim, estou pronto para te conhecer melhor a cada dia e aproveitarmos o tempo que temos juntos. Espero que se divirta com a surpresa assim como nos divertimos em fazer, não é nem metade do que você merece e um dia eu prometo que vamos fazer uma grande surpresa de verdade com uma linda festa para comemorar seu dia tão especial, obrigado por ser meu amigo e feliz aniversário Matheus <3.`,
+  diana: `Ah, Você me pegou!
+(Espero que pity baixo) >.<
+
+Feliz aniversário JunJun! Mais um ano se completa, infelizmente é 22 mas são 22 anos que uma das pessoas mais incríveis do mundo nasceu. Nos últimos anos nos aproximamos e eu não poderia estar mais grata por essa escolha, você ser meu melhor amigo hoje significa muito mais do que você se quer pode imaginar. Tenho orgullho e faço questão de que você esteja no meu dia a dia.
+(Mesmo quando brigamos)
+
+Eu simplesmente amo como apesar de tudo na vida você é alguém que irradia felicidade, leveza, é como um pequeno pedaço do sol que ilumina nossas vidas, e essa essência eu espero que você nunca perca. Estou muito contente com suas conquistas, finalmente entrando na escala 5x2 e agora finalmente ganhando um emprego digno! Espero que tenhamos mais e mais tempo para passar juntos e nos divertir.
+
+Falar dos nossos gachas, fazer nossos RPG, nossos jogos, tudo! Juntos, e espero que para sempre. Novamente.. Feliz aniversário e de quebra, um feliz Natal.
+
+Com amor..        ~ Diana`,
+};
+
 export function Letter({ card }: { card: Card }) {
   return (
     <span className={s.letter} data-owner={card.id}>
@@ -88,7 +106,7 @@ export function Letter({ card }: { card: Card }) {
 
 export function Collection({
   owned = empty,
-  messages = {},
+  messages = birthdayMessages,
 }: {
   owned?: ReadonlySet<string>;
   messages?: Readonly<Partial<Record<string, string>>>;
