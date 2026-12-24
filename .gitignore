@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.local
+
+.openai/
+.preview-tools/
+.env
+.env.*
+*.zip
+/src/assets/images/icons dos banners/icones dos banner/

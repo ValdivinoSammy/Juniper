@@ -1,0 +1,40 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <defs>
+    <linearGradient id="silk" x2=".2" y2="1">
+      <stop stop-color="#ab385b"/><stop offset=".18" stop-color="#ed849c"/><stop offset=".36" stop-color="#ffd2cf"/><stop offset=".65" stop-color="#eb8299"/><stop offset="1" stop-color="#a32d51"/>
+    </linearGradient>
+    <linearGradient id="tail" x2="1" y2=".25">
+      <stop stop-color="#a63355"/><stop offset=".25" stop-color="#f598a9"/><stop offset=".46" stop-color="#ffcec5"/><stop offset=".72" stop-color="#ed849c"/><stop offset="1" stop-color="#982549"/>
+    </linearGradient>
+    <radialGradient id="gem" cx=".35" cy=".25" r=".75">
+      <stop stop-color="#fff"/><stop offset=".26" stop-color="#ff97a9"/><stop offset=".8" stop-color="#b4184b"/><stop offset="1" stop-color="#690f31"/>
+    </radialGradient>
+    <path id="star" d="M0-12Q1-1 8 0Q1 1 0 12Q-1 1-8 0Q-1-1 0-12" fill="#bc8441"/>
+    <g id="half">
+      <g fill="none" stroke="#c79448">
+        <path d="M-4 24Q68 153 180 77M0 25Q42 157 115 117T180 77"/>
+        <path d="M-5 26Q59 165 180 78" stroke="#b68142" stroke-width="8" stroke-dasharray=".1 10" stroke-linecap="round"/>
+        <path d="M-5 25Q59 164 180 77" stroke="#fffdf1" stroke-width="6" stroke-dasharray=".1 10" stroke-linecap="round"/>
+        <path d="M43 100v29m33-13v27"/>
+      </g>
+      <use href="#star" x="43" y="132"/>
+      <circle cx="76" cy="143" r="4" fill="#d68983"/>
+      <use href="#star" x="76" y="161"/>
+      <g stroke="#a54158" stroke-width="1.2">
+        <path fill="url(#tail)" d="M181 76C115 107 163 162 90 167L109 176L108 192C167 174 135 115 181 88Z"/>
+        <path fill="url(#silk)" d="M181 79C121 20 93 12 88 53C80 114 109 110 180 87Z"/>
+        <path fill="#912244" d="M176 84C144 79 99 68 94 92C99 111 141 95 176 84"/>
+        <path fill="url(#silk)" d="M101 98Q126 81 174 85Q117 105 101 98"/>
+        <path fill="none" d="M172 82Q131 54 116 56M169 84L135 75M168 92Q148 105 144 128"/>
+        <path stroke="#ffe2c5" fill="none" d="M92 67Q85 0 164 68M110 186C138 173 139 153 143 141"/>
+      </g>
+      <use href="#star" x="61" y="52"/>
+      <use href="#star" x="143" y="22"/>
+    </g>
+  </defs>
+  <use href="#half"/><use href="#half" transform="translate(360) scale(-1 1)"/>
+  <path fill="url(#tail)" stroke="#93274b" d="M167 66Q180 61 193 66L195 97Q180 102 165 97Z"/>
+  <path fill="url(#gem)" stroke="#ffdc89" stroke-width="3" d="M180 101C173 95 152 78 167 70Q174 67 180 74Q186 67 193 70C208 78 187 95 180 101Z"/>
+  <path stroke="#b88941" d="M180 100v23"/>
+  <use href="#star" x="180" y="129"/>
+</svg>

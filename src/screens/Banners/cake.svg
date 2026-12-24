@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 128">
+  <defs>
+    <linearGradient id="cream">
+      <stop stop-color="#e69197"/><stop offset=".36" stop-color="#fff1da"/><stop offset="1" stop-color="#ef9fa3"/>
+    </linearGradient>
+    <g id="sprig" fill="#c28b40">
+      <path fill="none" stroke="#b2803c" stroke-width="1.7" d="M111 98Q59 104 13 65M90 96Q64 89 58 64M40 83Q22 79 12 94Q10 103 21 97"/>
+      <path d="M73 94Q48 89 43 108Q59 109 73 94M57 90Q37 84 34 66Q52 73 57 90M83 93Q71 79 86 71Q91 83 83 93M31 79Q12 63 8 80Z"/>
+      <path d="M51 54C35 36 53 32 56 44C67 28 77 46 51 54" fill="#cf5977"/>
+      <path d="M94 22Q95 38 106 39Q95 40 94 55Q93 40 82 39Q93 38 94 22"/>
+      <circle cx="32" cy="55" r="3"/><circle cx="78" cy="60" r="3"/>
+    </g>
+    <g id="candle">
+      <path fill="#ffb744" stroke="#d26b34" d="M0 0Q-10-3 1-18Q11-2 0 0"/>
+      <rect x="-4" y="3" width="8" height="26" fill="#fff3ce" stroke="#bf794c"/>
+      <path stroke="#d34168" stroke-width="4" d="M-4 13l8-6m-8 16l8-6"/>
+    </g>
+  </defs>
+  <use href="#sprig"/><use href="#sprig" transform="translate(320) scale(-1 1)"/>
+  <ellipse cx="160" cy="105" rx="58" ry="11" fill="#fff4cb" stroke="#bb803f" stroke-width="3"/>
+  <g stroke="#b35559" stroke-width="2">
+    <path fill="url(#cream)" d="M118 59H202V100Q160 115 118 100Z"/>
+    <path fill="none" stroke="#dc6684" stroke-width="4" d="M118 77q10 26 21 2q21 28 42 0q11 24 21-2"/>
+    <path fill="#fffbeb" d="M118 58C113 73 128 83 136 70Q159 94 184 70C194 85 206 71 202 58"/>
+    <ellipse cx="160" cy="58" rx="42" ry="10" fill="#ffecd9"/>
+  </g>
+  <use href="#candle" x="136" y="29"/><use href="#candle" x="184" y="29"/><use href="#candle" x="160" y="20"/>
+  <path fill="#ce325e" d="M160 81C130 58 154 54 160 65C166 54 190 58 160 81"/>
+</svg>

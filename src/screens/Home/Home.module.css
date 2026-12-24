@@ -1,0 +1,100 @@
+.home h1 {
+  margin: 0;
+  position: absolute;
+  top: 4%;
+  width: min(86vw, 55dvh, 540px);
+  left: 50%;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 3px 2px #01052d) drop-shadow(0 0 14px #399ffc88);
+}
+.home footer {
+  position: absolute;
+  bottom: max(6%, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.enter {
+  width: min(74vw, 328px);
+  height: clamp(52px, 7.3dvh, 66px);
+  position: relative;
+  touch-action: none;
+  border: 1px solid #dceaff9e;
+  background: linear-gradient(115deg, #0d1b30ef, #1b3551e0, #0b182cef);
+  border-radius: 5px;
+  box-shadow: 0 10px 32px #02091ab0;
+  letter-spacing: 0.32em;
+  text-indent: 0.32em;
+  font: 700 clamp(14px, 2dvh, 17px) var(--ui);
+  text-shadow: 0 1px 6px #01091c;
+}
+.enter:before,
+.enter:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%) rotate(45deg);
+  width: 8px;
+  height: 8px;
+  background: var(--ivory);
+  box-shadow:
+    0 0 0 3px #142441,
+    0 0 0 4px #c6daef;
+  transition: transform 0.4s var(--ease);
+}
+.enter:after {
+  left: 100%;
+}
+.track {
+  position: absolute;
+  inset: 4px;
+  overflow: hidden;
+  border: 1px solid #bfe9ff40;
+  border-radius: 2px;
+}
+.home i {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(100deg, #26507b, #477b9f 85%, #c4efff);
+  box-shadow: 0 0 16px #91dfff;
+}
+.home b {
+  position: relative;
+}
+.home p {
+  color: #d7e6f7;
+  font-size: 13px;
+  letter-spacing: 0.055em;
+  margin: 14px 0 0;
+  text-shadow: 0 1px 6px black;
+}
+@media (max-width: 600px) {
+  .home h1 {
+    top: 11%;
+    width: 83vw;
+  }
+}
+@media (hover: hover) {
+  .enter:hover {
+    border-color: var(--ivory);
+    translate: 0 -3px;
+  }
+  .enter:hover:before,
+  .enter:hover:after {
+    transform: translate(-50%, -50%) rotate(135deg);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home footer {
+    animation: lift 0.8s var(--ease) both;
+  }
+  @keyframes lift {
+    from {
+      opacity: 0;
+      translate: 0 14px;
+    }
+  }
+}
